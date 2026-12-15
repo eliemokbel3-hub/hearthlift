@@ -76,14 +76,14 @@
   <header>
     <div class="app"><span class="mark" aria-hidden="true"></span>Hearthlift</div>
     <h1>Privacy policy</h1>
-    <p class="date">Effective date: 29 November 2026</p>
+    <p class="date">Effective date: 16 December 2026</p>
   </header>
 
   <div class="summary">
     <p><strong>Short version:</strong> your training data stays on your phone. Hearthlift has no account, no ads, no
     analytics and no internet permission, so the app cannot send your data anywhere. Two things involve someone else,
-    and only when you choose them: buying Pro, which Google Play handles, and the suggestions form, which opens in your
-    browser.</p>
+    and only when you choose them: the suggestions form, which opens in your browser, and, once Pro is on sale, buying
+    it, which Google Play handles.</p>
   </div>
 
   <h2>What the app keeps, and where</h2>
@@ -93,7 +93,10 @@
     <li>your sessions and sets (weight, reps, reps in reserve, rest taken), notes, and deload marks;</li>
     <li>your bodyweight, if you enter it;</li>
     <li>your settings, and the state of a running rest timer;</li>
-    <li>whether you have bought Pro, saved as a simple yes or no. It is never put in a backup.</li>
+    <li>whether you have bought Pro, saved as a simple yes or no, and if you enter a code for the Pro features, a
+    scrambled form of that code and when you entered it. Neither is ever put in a backup;</li>
+    <li>while voice control is on, an unpacked copy of the speech model that comes with the app. It holds nothing about
+    you and is deleted when you turn voice control off.</li>
   </ul>
   <p>None of this leaves your phone through the app. Android's cloud backup and device-to-device transfer are turned
   off for Hearthlift, so they do not copy it either.</p>
@@ -114,7 +117,9 @@
   </ul>
 
   <h2>Buying Pro</h2>
-  <p>Pro is a one-time purchase made through Google Play. Google handles the payment, your Google account and the
+  <p>Pro is not on sale yet. Until it is, the app asks Google Play nothing. If you were given a code for the Pro
+  features, the app checks and remembers it on your phone only.</p>
+  <p>Once Pro is on sale, it is a one-time purchase made through Google Play. Google handles the payment, your Google account and the
   receipt; the app never sees your payment details. The app asks the Google Play app on your phone whether you own Pro
   and remembers the answer on the phone. Google gives the developer the sales records it gives every seller on Google
   Play (for example the order number, date, price and country). Google's own privacy policy covers the purchase:
@@ -138,22 +143,59 @@
   notifications (on Android 12 and later it also asks Android to deliver none to it), and it never stores, logs or
   sends the song information. You can turn the access off at any time in Android's settings.</p>
 
+  <h2>Voice control and the microphone</h2>
+  <p>Voice control is optional and off until you turn it on in Settings › Hands-free. The app then asks for the
+  microphone.</p>
+  <ul>
+    <li><strong>What it is for.</strong> During a workout, the app uses this phone's microphone to hear "start set" and
+    "finish set", also while the screen is off. "Test voice" in Settings listens for up to 20 seconds when you tap
+    it.</li>
+    <li><strong>What happens to the sound.</strong> It is recognised on this phone, by a speech model that is part of
+    the app. Nothing is recorded or sent: each moment of sound is dropped as soon as it has been checked for the two
+    phrases. The app also keeps no text of what it heard.</li>
+    <li><strong>How you can tell.</strong> While the phone listens, the app shows a notification with a Stop button and,
+    on Android 12 and later, Android shows a green dot.</li>
+    <li><strong>When it stops.</strong> When you end the session, tap Stop or turn voice control off, and by itself
+    after 15 minutes without a set or a running timer. Nothing you say during a phone call counts as a command.</li>
+  </ul>
+  <p>You can take the microphone permission back at any time in Android's settings. The rest of the app works without
+  it.</p>
+
+  <h2>Headphone button</h2>
+  <p>Also optional and off until you turn it on. When you press the assistant button of your headphones, Android tells
+  the app that the button was pressed, and nothing else. During a workout the press starts or saves a set. At other
+  times the app passes it on to your phone's assistant, or Android asks you which app to use when there are several.
+  This uses no microphone.</p>
+  <p>Some headphones, such as Galaxy Buds, send their button only to your phone's Digital assistant app, so the app can
+  be chosen as that app while the headphone button is on. While it is, the gesture that opens your phone's assistant
+  (such as holding the side button) also comes to the app. The app reads nothing from it and opens another app on your
+  phone that handles that gesture; Android asks you which one when there are several, and when there is none you hear a
+  low tone. That other app may not be the assistant you had before. "Hey Google" does not work while the app is chosen.
+  You can choose your assistant again at any time in Android's settings.</p>
+
   <h2>Permissions and why</h2>
   <ul class="perms">
-    <li><b>Notifications</b><span>The "Rest over" alert, also on the lock screen, and the timer notification with
-    +30 s and Dismiss.</span></li>
+    <li><b>Notifications</b><span>The "Rest over" alert, also on the lock screen, the timer notification with +30 s and
+    Dismiss, and while the phone listens, a notification with Stop.</span></li>
     <li><b>Alarms &amp; reminders (exact alarms, optional)</b><span>So the rest timer goes off on time when the phone is
     locked or the app is closed. You allow it in Android's settings, and can turn it off there; without it the alert
-    can be late.</span></li>
-    <li><b>Run at startup</b><span>To set a running rest timer again after the phone restarts.</span></li>
-    <li><b>Vibrate</b><span>To vibrate when rest is over.</span></li>
+    can be late. With the headphone button or voice control on, it also ends them on time when a code for the extra
+    features ends: the button is turned off and the speech model's copy is removed from the phone.</span></li>
+    <li><b>Run at startup</b><span>To set a running rest timer again after the phone restarts and, with the headphone
+    button or voice control on, the end of a code for the extra features.</span></li>
+    <li><b>Vibrate</b><span>To vibrate when rest is over, and when a set is saved hands-free.</span></li>
+    <li><b>Microphone (optional)</b><span>Only for voice control, as described above.</span></li>
+    <li><b>Foreground service (microphone)</b><span>Only for voice control: to go on listening during a workout while the
+    screen is off, always with a notification.</span></li>
+    <li><b>Keep the phone awake</b><span>To finish saving a set after a press of the headphone button, or while the phone
+    listens, with the screen off.</span></li>
     <li><b>Appear on top (optional)</b><span>Only for the timer bubble, which shows your rest time over other apps. It
     is off until you turn it on.</span></li>
     <li><b>Notification access (optional)</b><span>Only for music song info, as described above.</span></li>
-    <li><b>Google Play billing</b><span>To buy Pro through Google Play.</span></li>
+    <li><b>Google Play billing</b><span>To buy Pro through Google Play, once Pro is on sale.</span></li>
   </ul>
-  <p>Hearthlift does not ask for internet access, location, contacts, camera, microphone, or your photos and files (the
-  file picker gives it only the one file you choose).</p>
+  <p>Hearthlift does not ask for internet access, location, contacts, camera, or your photos and files (the file picker
+  gives it only the one file you choose).</p>
 
   <h2>Children</h2>
   <p>Hearthlift is a workout log for adults and is not directed at children. It collects no personal data from anyone,
